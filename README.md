@@ -15,7 +15,7 @@
 ## 安装
 
 ```bash
-npx skills add <your-username>/baoyan-info@baoyan-info
+npx skills add schrolemons/baoyan-info --skill baoyan-info
 ```
 
 ## 使用
